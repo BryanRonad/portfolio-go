@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+/* Theme CSS Variables - Keep in sync with tailwind.config.ts */
+:root {
+  --bg-primary: #0f172a;
+  --bg-secondary: #1e293b;
+  --bg-tertiary: #334155;
+  --text-primary: #e2e8f0;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --accent: #f59e0b;
+  --accent-dark: #d97706;
+  --border-light: #475569;
+  --border-default: #334155;
+  --border-dark: #1e293b;
+  --footer: #948979;
+}
+
+/* Custom Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--bg-tertiary);
+  border-radius: 5px;
+  transition: background 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--border-light);
+}
+
+/* Firefox Scrollbar */
+* {
+  scrollbar-color: var(--bg-tertiary) var(--bg-primary);
+  scrollbar-width: thin;
+}
+
+/* Optional: Amber accent on hover for extra flair */
+html:hover ::-webkit-scrollbar-thumb {
+  background: var(--border-light);
+}
+
+html:hover ::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+  box-shadow: 0 0 6px rgba(245, 158, 11, 0.5);
+}
+
+/* Modal and scrollable containers */
+div[class*="overflow-y-auto"]::-webkit-scrollbar {
+  width: 10px;
+}
+
+div[class*="overflow-y-auto"]::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+
+div[class*="overflow-y-auto"]::-webkit-scrollbar-thumb {
+  background: var(--bg-tertiary);
+  border-radius: 5px;
+}
+
+div[class*="overflow-y-auto"]::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+  box-shadow: 0 0 6px rgba(245, 158, 11, 0.5);
+}

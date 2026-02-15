@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600">
+  <defs>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1e293b;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill="url(#grad2)"/>
+  <!-- Header -->
+  <rect x="0" y="0" width="1200" height="60" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="30" y="40" font-size="20" font-weight="bold" fill="#f1f5f9">Admin Dashboard</text>
+  <!-- Sidebar -->
+  <rect x="0" y="60" width="240" height="540" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <!-- Main content -->
+  <rect x="240" y="60" width="960" height="540" fill="#1e293b"/>
+  <!-- Cards -->
+  <rect x="260" y="100" width="280" height="150" fill="#334155" rx="4" stroke="#475569" stroke-width="1"/>
+  <text x="400" y="160" text-anchor="middle" fill="#f1f5f9" font-size="18">Users: 1,234</text>
+  
+  <rect x="560" y="100" width="280" height="150" fill="#334155" rx="4" stroke="#475569" stroke-width="1"/>
+  <text x="700" y="160" text-anchor="middle" fill="#f1f5f9" font-size="18">Projects: 45</text>
+  
+  <rect x="860" y="100" width="320" height="150" fill="#334155" rx="4" stroke="#475569" stroke-width="1"/>
+  <text x="1020" y="160" text-anchor="middle" fill="#f1f5f9" font-size="18">Revenue: $12.5k</text>
+  <!-- Chart area -->
+  <rect x="260" y="280" width="920" height="280" fill="#0f172a" rx="4" stroke="#475569" stroke-width="1"/>
+  <text x="720" y="400" text-anchor="middle" fill="#64748b" font-size="16">Analytics Chart</text>
+</svg>
